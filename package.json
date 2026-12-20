@@ -20,7 +20,7 @@
     "ai"
   ],
   "author": "Markus Begerow",
-  "license": "ISC",
+  "license": "MIT",
   "dependencies": {
     "electron-edge-js": "^38.0.0",
     "electron-squirrel-startup": "^1.0.1"
